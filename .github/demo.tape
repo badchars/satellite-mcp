@@ -9,10 +9,15 @@ Set Theme "Catppuccin Mocha"
 Set Padding 20
 Set TypingSpeed 40ms
 
-# Ensure node/satellite-mcp is in PATH
-Type `export PATH="/Users/orhanyildirim/.nvm/versions/node/v22.19.0/bin:$PATH" && clear`
+# Setup: alias satellite-mcp to use correct PATH (hidden from recording)
+Hide
+Type "alias satellite-mcp='/tmp/satellite-mcp-demo.sh'"
 Enter
-Sleep 1s
+Sleep 500ms
+Type "clear"
+Enter
+Sleep 500ms
+Show
 
 # Show help output
 Type `satellite-mcp --help`
